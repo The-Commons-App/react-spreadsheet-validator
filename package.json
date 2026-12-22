@@ -10,7 +10,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kaizen-tech-collective/react-spreadsheet-validator.git"
+    "url": "git+https://github.com/The-Commons-App/react-spreadsheet-validator.git"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
